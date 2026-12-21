@@ -1,0 +1,20 @@
+figure_row,table_covariate,y_pixel,after_matching_figure,post_match_smd_table,post_match_difference,post_match_reproduced_by_generator,before_matching_figure,pre_match_smd_table,pre_match_difference,before_matching_dot
+Number of major epicardial coronary vessels with >=1 stenosis >=50%,STENOTIC VESSEL COUNT,301.0,0.1201,0.028,0.0921,True,1.7408,1.741,-0.0002,whole
+Gensini score,GENSINI SCORE,433.0,0.0497,-0.028,0.0777,True,1.2951,1.276,0.0191,whole
+Diastolic BP,DIASTOLIC BLOOD PRESSURE,565.0,0.0076,-0.044,0.0516,True,-0.345,-0.203,-0.142,whole
+Waist-hip ratio,WHR,697.0,0.1297,0.090,0.0397,True,,0.154,,hidden behind the blue dot
+Antihypertensive medication,ANTIHYPERTENSIVE USE,829.0,0.0076,-0.130,0.1376,True,-0.1483,-0.132,-0.0163,whole
+Statin use,STATIN USE,961.0,0.0897,0.010,0.0797,True,,0.125,,hidden behind the blue dot
+Sex,Sex,1093.0,0.0179,-0.142,0.1599,True,-0.0179,-0.108,0.0901,whole
+Smoking status,SMOKING STATUS,1225.0,0.0918,0.024,0.0678,True,0.0618,0.090,-0.0282,whole
+BMI,BMI,1357.0,0.0745,0.110,-0.0355,True,0.058,-0.084,0.142,partly hidden (from left edge)
+Diabetes mellitus,DIABETES MELLITUS,1489.0,0.0697,0.024,0.0457,True,0.0621,0.080,-0.0179,partly hidden (from left edge)
+LDL cholesterol,LDL CHOLESTEROL_,1621.0,0.0718,-0.004,0.0758,True,0.0517,0.072,-0.0203,partly hidden (from left edge)
+History of premature CAD,FAMILY HISTORY OF PREMATURE CAD,1753.0,0.0345,0.090,-0.0555,True,0.0676,0.069,-0.0014,whole
+Age,Age,1885.0,0.0076,-0.057,0.0646,True,0.0421,-0.062,0.1041,whole
+Systolic BP,SYSTOLIC BLOOD PRESSURE,2017.0,-0.0552,-0.065,0.0098,True,-0.0683,-0.043,-0.0253,partly hidden (from left edge)
+HDL cholesterol,HDL CHOLESTEROL,2149.0,0.1449,0.145,-0.0001,True,0.0476,-0.041,0.0886,whole
+eGFR,eGFR_,2281.0,0.0918,0.106,-0.0142,True,0.0718,-0.037,0.1088,partly hidden (from left edge)
+History of hyperlipidemia,HISTORY HLP,2413.0,0.0421,0.046,-0.0039,True,0.0345,-0.035,0.0695,partly hidden (from left edge)
+Triglycerides,TRIGLYCERIDES,2545.0,0.0676,-0.125,0.1926,True,-0.1525,0.017,-0.1695,whole
+Left-ventricular ejection fraction,LVEF,2677.0,0.0179,0.033,-0.0151,True,0.0117,-0.009,0.0207,partly hidden (from left edge)

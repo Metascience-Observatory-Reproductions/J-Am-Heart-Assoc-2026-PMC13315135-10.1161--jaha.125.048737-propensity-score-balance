@@ -1,0 +1,3 @@
+panel,table_column,plotted_points,table_values,points_read,agree_within_tolerance,tolerance_smd,table_values_reproduced_by_generator
+"Figure S2, After Matching (blue dots)",Post-Match SMD,19,19,19,2,0.005,19
+"Figure S2, Before Matching (red dots)",Pre-Match SMD,19,19,17,2,0.005,0
